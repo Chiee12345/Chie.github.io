@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Gentle circle -->
+  <circle cx="50" cy="50" r="45" fill="#90EE90" stroke="#90EE90" stroke-width="2"/>
+  <!-- Soft, rounded heart -->
+  <path d="M50 80 Q50 65 35 50 Q20 35 20 20 Q20 10 27.5 2.5 Q35 -5 50 -5 Q65 -5 72.5 2.5 Q80 10 80 20 Q80 35 65 50 Q50 65 50 80 Z" fill="#ADD8E6"/>
+</svg>

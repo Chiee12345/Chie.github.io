@@ -1,0 +1,17 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer circle with soft green -->
+  <circle cx="100" cy="100" r="90" fill="#A8D5BA" opacity="0.3"/>
+  
+  <!-- Middle circle for depth -->
+  <circle cx="100" cy="100" r="75" fill="#A8D5BA" opacity="0.5"/>
+  
+  <!-- Inner soft heart shape in light blue/lavender -->
+  <path d="M100 140 C 100 140, 70 110, 70 90 C 70 75, 80 65, 90 65 C 95 65, 100 70, 100 70 C 100 70, 105 65, 110 65 C 120 65, 130 75, 130 90 C 130 110, 100 140, 100 140 Z" 
+        fill="#B8C5E0" 
+        stroke="#9FB4D4" 
+        stroke-width="2"
+        stroke-linejoin="round"/>
+  
+  <!-- Subtle highlight on heart for warmth -->
+  <ellipse cx="95" cy="80" rx="8" ry="12" fill="#D4DCEF" opacity="0.6"/>
+</svg>
